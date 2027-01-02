@@ -1,0 +1,9 @@
+{
+ "discovered": [],
+ "probed": {},
+ "failures": {
+  "greenhouse:etsy": 273,
+  "greenhouse:vimeo": 273
+ },
+ "adzunaCursor": 0
+}
